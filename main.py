@@ -5,7 +5,7 @@ from database import get_db
 from checkout import checkout_logic
 
 app = FastAPI()
-SRN = "PES2UG23CS078"
+SRN = "PES2UG23CS078" #Ankush Gowda KR
 templates = Jinja2Templates(directory="templates")
 
 
